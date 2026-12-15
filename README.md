@@ -5,8 +5,8 @@
 **Помощник по армиям в Path of Exile 2**  
 Army planning and battle advice for Path of Exile 2
 
-**[Скачать для Windows · Download for Windows](https://github.com/dooooog3-lang/PoE2-Battlefield-AI/releases/download/v0.5.6.8/PoE2_Battlefield_AI_V0.5.6.8_Portable_Win64.rar)**  
-v0.5.6.8 · Windows 10 / 11 x64 · RAR · 24 MB · RU / EN
+**[Скачать для Windows · Download for Windows](https://github.com/dooooog3-lang/PoE2-Battlefield-AI/releases/download/v0.5.6.9/PoE2_Battlefield_AI_V0.5.6.9_Portable_Win64.rar)**  
+v0.5.6.9 · Windows 10 / 11 x64 · RAR · 24 MB · RU / EN
 
 [Русский](#русский) · [English](#english) · [Все версии / All releases](https://github.com/dooooog3-lang/PoE2-Battlefield-AI/releases)
 
@@ -72,4 +72,3 @@ Open a stronghold on **Overview** to compare factions and recruitment buildings.
 
 Неофициальный помощник сообщества. Проект не связан с Grinding Gear Games.  
 Unofficial community tool. This project is independent of Grinding Gear Games.
-
