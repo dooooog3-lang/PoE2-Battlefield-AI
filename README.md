@@ -5,8 +5,8 @@
 **Помощник по армиям в Path of Exile 2**  
 Army planning and battle advice for Path of Exile 2
 
-**[Скачать для Windows · Download for Windows](https://github.com/dooooog3-lang/PoE2-Battlefield-AI/releases/download/v0.5.6.9/PoE2_Battlefield_AI_V0.5.6.9_Portable_Win64.rar)**  
-v0.5.6.9 · Windows 10 / 11 x64 · RAR · 24 MB · RU / EN
+**[Скачать для Windows · Download for Windows](https://github.com/dooooog3-lang/PoE2-Battlefield-AI/releases/download/v0.5.7.3/PoE2_Battlefield_AI_V0.5.7.3_Portable_Win64.rar)**  
+v0.5.7.3 · Windows 10 / 11 x64 · RAR · 24 MB · RU / EN
 
 [Русский](#русский) · [English](#english) · [Все версии / All releases](https://github.com/dooooog3-lang/PoE2-Battlefield-AI/releases)
 
@@ -28,6 +28,10 @@ v0.5.6.9 · Windows 10 / 11 x64 · RAR · 24 MB · RU / EN
 4. **Проверь расстановку.** На экране Battlefield нажми ту же комбинацию до начала боя. Помощник предложит позиции и отметит участок, где пригодится твоя помощь. Звёздочка у метки означает, что видна только часть вражеской армии.
 
 **Отряды командиров.** Программа отдельно запоминает составы Альтеи, Вандроса и Кастриана. Например, если у Кастриана есть Gemling Shieldbearer, голубая подсказка покажет их количество и способность снижать дальний урон. В расчёт твоей армии они попадут после перевода в игре. После перевода обнови оба снимка.
+
+**Походы командиров.** Открой «Походы командиров» в левом меню. В памятке по T15 есть ориентиры по мощи одной армии и советы, когда лучше пополнить войска. Снимок карты не нужен.
+
+**Развитие города.** Выбери фракцию для плана строительства с нуля. Сними дерево построек в River Keep, чтобы увидеть следующий шаг. Для сравнения защитников сначала сними Your Army, затем Defend the Castle.
 
 **Как читать прогноз.** Оценка преимущества учитывает составы, численность и способности. Шанс победы показывается отдельно, когда накоплено достаточно подтверждённых результатов. Модель может ошибаться. Если отряд или число распознаны неверно, проверь их в «Диагностике».
 
@@ -54,6 +58,10 @@ Before spending gold on recruits, check whether another commander already has th
 4. **Plan deployment.** On the Battlefield screen, press the shortcut before starting the fight. The assistant suggests positions and marks the front where you could help. An asterisk means only part of the enemy lineup was visible.
 
 **Commanders.** Althea, Vandros and Castrian have separate rosters. A blue panel shows the owner, stack size and useful ability from your last scan. To include that stack in your army forecast, move it in the game and scan both screens again.
+
+**Commander maps.** Open **Commander maps** in the sidebar for suggested army strength per commander on T15 maps and advice on when to replenish troops. No map capture is needed.
+
+**Stronghold.** Choose a faction for a building plan from scratch. Capture the building tree in River Keep for the next step. To compare defenders, capture Your Army followed by Defend the Castle.
 
 **Reading the forecast.** Estimated advantage reflects the lineups, troop counts and abilities. Win probability is a separate estimate that needs enough confirmed battle results. Predictions can be wrong. If a portrait or count looks off, review it in **Diagnostics**.
 
